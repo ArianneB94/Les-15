@@ -1,0 +1,76 @@
+body{
+background-color: rgb(180, 234, 188);
+color: rgb(0, 0, 0);
+font-size: 19px;
+font-family: Verdana, sans-serif;
+padding: 5px, 5px,;
+}
+header{
+    background-color: rgb(97, 161, 92);
+    font-size: 16px;
+    font-family: Verdana, sans-serif;
+    height: 90px;
+    padding: 5px, 5px,;
+}
+h1{
+    font-size: 19px;
+}
+div{
+    background-color: rgb(109, 194, 100);
+    margin:  100px 100px;
+    padding: 20px 20px;
+    max-height: 320px;
+    padding: 5px, 5px,;
+}
+p{
+    font-size: 16px;
+    font-family: 'Lucida Sans', Verdana, sans-serif;
+    width: 750px;
+}
+ul a{
+color: white;
+text-decoration: none;
+}
+li{
+display: inline-block;
+height: 22px;
+width: 100px;
+padding: 12px;
+text-align: center;
+color: rgb(137, 216, 136);
+border-left: 2px solid rgb(8, 95, 39);
+border-right: 1px solid rgb(46, 105, 54);
+background-color: rgb(93, 215, 125);
+margin: 20px 20px 20px 0px;
+}
+li:hover{
+color: black;
+background-color: rgb(197, 195, 106);
+font-size: 18px;
+border-style: none;
+}
+a:hover{
+color:black
+}
+input[type="text"], input[type="email"], textarea, select, button{
+    display: block;
+    margin: 15px 0px;
+    width: 400px;
+    box-sizing: border-box;
+    border-radius: 20px;
+}
+textarea{
+    height: 100px;
+    padding: 20px 4px;
+}
+button:active{
+    background-color: rgb(197, 195, 106);
+    color: white;
+    border-radius: 4px; 
+    box-shadow: inset 2px 2px 5px rgb(110, 214, 50);
+}
+footer{
+    font-size: 10px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 5px, 5px,;
+}
